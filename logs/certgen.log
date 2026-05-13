@@ -1,0 +1,374 @@
+2026-05-14 00:17:02.647 WARN  [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=48m34s908ms).
+2026-05-14 00:31:16.906 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-14 00:31:16.909 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-14 00:33:13.557 INFO  [JavaFX-Launcher] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-14 00:33:13.707 INFO  [JavaFX-Launcher] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@45e1c74b
+2026-05-14 00:33:13.708 INFO  [JavaFX-Launcher] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-14 00:33:13.763 INFO  [JavaFX-Launcher] o.f.c.internal.license.VersionPrinter    : Flyway Community Edition 9.22.3 by Redgate
+2026-05-14 00:33:13.763 INFO  [JavaFX-Launcher] o.f.c.internal.license.VersionPrinter    : See release notes here: https://rd.gt/416ObMi
+2026-05-14 00:33:13.764 INFO  [JavaFX-Launcher] o.f.c.internal.license.VersionPrinter    : 
+2026-05-14 00:33:13.772 INFO  [JavaFX-Launcher] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/certgen_db (PostgreSQL 16.8)
+2026-05-14 00:33:13.781 WARN  [JavaFX-Launcher] o.f.c.internal.database.base.Database    : Flyway upgrade recommended: PostgreSQL 16.8 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2026-05-14 00:33:13.805 INFO  [JavaFX-Launcher] o.f.core.internal.command.DbValidate     : Successfully validated 2 migrations (execution time 00:00.016s)
+2026-05-14 00:33:13.846 INFO  [JavaFX-Launcher] o.f.core.internal.command.DbMigrate      : Current version of schema "certgen": 1
+2026-05-14 00:33:13.851 INFO  [JavaFX-Launcher] o.f.core.internal.command.DbMigrate      : Schema "certgen" is up to date. No migration necessary.
+2026-05-14 00:35:13.368 INFO  [ForkJoinPool.commonPool-worker-1] r.c.service.BatchGenerationService       : Starting batch generation: batchId=fc3972eb-a658-4ca8-a7cb-f6e6755a7717, total=3, template=diploma-template.docx
+2026-05-14 00:35:13.488 INFO  [pool-3-thread-2] r.c.service.BatchGenerationService       : === BUILD DATA ===
+2026-05-14 00:35:13.488 INFO  [pool-3-thread-2] r.c.service.BatchGenerationService       : FULL NAME = Иванов Иван Иванович
+2026-05-14 00:35:13.488 INFO  [pool-3-thread-2] r.c.service.BatchGenerationService       : EVENT = залупа
+2026-05-14 00:35:13.488 INFO  [pool-3-thread-2] r.c.service.BatchGenerationService       : UNIVERSITY = МГУ
+2026-05-14 00:35:13.488 INFO  [pool-3-thread-2] r.c.service.BatchGenerationService       : CITY = Москва
+2026-05-14 00:35:13.488 INFO  [pool-3-thread-2] r.c.service.BatchGenerationService       : FACULTY = ФИТ
+2026-05-14 00:35:13.488 INFO  [pool-3-thread-2] r.c.service.BatchGenerationService       : DATE = 14.05.2026
+2026-05-14 00:35:13.489 INFO  [pool-3-thread-2] r.c.service.BatchGenerationService       : PLACEHOLDER MAP = {{{ФИО}}=Иванов Иван Иванович, {{МЕРОПРИЯТИЕ}}=залупа, {{УНИВЕРСИТЕТ}}=МГУ, {{ГОРОД}}=Москва, {{ФАКУЛЬТЕТ}}=ФИТ, {{ДАТА}}=14.05.2026}
+2026-05-14 00:35:13.493 INFO  [pool-3-thread-3] r.c.service.BatchGenerationService       : === BUILD DATA ===
+2026-05-14 00:35:13.493 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : === BUILD DATA ===
+2026-05-14 00:35:13.493 INFO  [pool-3-thread-3] r.c.service.BatchGenerationService       : FULL NAME = Иванов Иван Иванович
+2026-05-14 00:35:13.493 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : FULL NAME = Иванов Иван Иванович
+2026-05-14 00:35:13.493 INFO  [pool-3-thread-3] r.c.service.BatchGenerationService       : EVENT = залупа
+2026-05-14 00:35:13.493 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : EVENT = залупа
+2026-05-14 00:35:13.493 INFO  [pool-3-thread-3] r.c.service.BatchGenerationService       : UNIVERSITY = МГУ
+2026-05-14 00:35:13.493 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : UNIVERSITY = МГУ
+2026-05-14 00:35:13.493 INFO  [pool-3-thread-3] r.c.service.BatchGenerationService       : CITY = Москва
+2026-05-14 00:35:13.493 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : CITY = Москва
+2026-05-14 00:35:13.493 INFO  [pool-3-thread-3] r.c.service.BatchGenerationService       : FACULTY = ФИТ
+2026-05-14 00:35:13.493 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : FACULTY = ФИТ
+2026-05-14 00:35:13.493 INFO  [pool-3-thread-3] r.c.service.BatchGenerationService       : DATE = 14.05.2026
+2026-05-14 00:35:13.493 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : DATE = 14.05.2026
+2026-05-14 00:35:13.493 INFO  [pool-3-thread-3] r.c.service.BatchGenerationService       : PLACEHOLDER MAP = {{{ФИО}}=Иванов Иван Иванович, {{МЕРОПРИЯТИЕ}}=залупа, {{УНИВЕРСИТЕТ}}=МГУ, {{ГОРОД}}=Москва, {{ФАКУЛЬТЕТ}}=ФИТ, {{ДАТА}}=14.05.2026}
+2026-05-14 00:35:13.493 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : PLACEHOLDER MAP = {{{ФИО}}=Иванов Иван Иванович, {{МЕРОПРИЯТИЕ}}=залупа, {{УНИВЕРСИТЕТ}}=МГУ, {{ГОРОД}}=Москва, {{ФАКУЛЬТЕТ}}=ФИТ, {{ДАТА}}=14.05.2026}
+2026-05-14 00:35:13.880 INFO  [pool-3-thread-1] r.c.s.UniversalCertificateRenderer       : DOCX placeholders replaced
+2026-05-14 00:35:13.881 INFO  [pool-3-thread-3] r.c.s.UniversalCertificateRenderer       : DOCX placeholders replaced
+2026-05-14 00:35:13.882 INFO  [pool-3-thread-2] r.c.s.UniversalCertificateRenderer       : DOCX placeholders replaced
+2026-05-14 00:35:14.004 INFO  [pool-3-thread-2] r.c.s.UniversalCertificateRenderer       : DOCX rendered: ./output/залупа/Иванов_Иван_Иванович_2026-05-14.docx
+2026-05-14 00:35:14.004 INFO  [pool-3-thread-3] r.c.s.UniversalCertificateRenderer       : DOCX rendered: ./output/залупа/Иванов_Иван_Иванович_2026-05-14.docx
+2026-05-14 00:35:14.004 INFO  [pool-3-thread-1] r.c.s.UniversalCertificateRenderer       : DOCX rendered: ./output/залупа/Иванов_Иван_Иванович_2026-05-14.docx
+2026-05-14 00:35:14.005 INFO  [pool-3-thread-3] r.c.service.BatchGenerationService       : Generated: ./output/залупа/Иванов_Иван_Иванович_2026-05-14.docx
+2026-05-14 00:35:14.005 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : Generated: ./output/залупа/Иванов_Иван_Иванович_2026-05-14.docx
+2026-05-14 00:35:14.005 INFO  [pool-3-thread-2] r.c.service.BatchGenerationService       : Generated: ./output/залупа/Иванов_Иван_Иванович_2026-05-14.docx
+2026-05-14 00:35:14.027 INFO  [ForkJoinPool.commonPool-worker-1] r.c.service.BatchGenerationService       : Batch completed: success=3, errors=0
+2026-05-14 00:35:35.680 INFO  [ForkJoinPool.commonPool-worker-1] r.c.service.BatchGenerationService       : Starting batch generation: batchId=bdd007f9-24f7-4579-a74e-ae114b5c9f7e, total=1, template=diploma-template.docx
+2026-05-14 00:35:35.706 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : === BUILD DATA ===
+2026-05-14 00:35:35.706 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : FULL NAME = Иванов Иван Иванович
+2026-05-14 00:35:35.706 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : EVENT = залупа
+2026-05-14 00:35:35.707 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : UNIVERSITY = МГУ
+2026-05-14 00:35:35.707 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : CITY = Москва
+2026-05-14 00:35:35.707 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : FACULTY = ФИТ
+2026-05-14 00:35:35.707 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : DATE = 14.05.2026
+2026-05-14 00:35:35.707 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : PLACEHOLDER MAP = {{{ФИО}}=Иванов Иван Иванович, {{МЕРОПРИЯТИЕ}}=залупа, {{УНИВЕРСИТЕТ}}=МГУ, {{ГОРОД}}=Москва, {{ФАКУЛЬТЕТ}}=ФИТ, {{ДАТА}}=14.05.2026}
+2026-05-14 00:35:35.753 INFO  [pool-4-thread-1] r.c.s.UniversalCertificateRenderer       : DOCX placeholders replaced
+2026-05-14 00:35:35.793 INFO  [pool-4-thread-1] r.c.s.UniversalCertificateRenderer       : DOCX rendered: ./output/залупа/Иванов_Иван_Иванович_2026-05-14.docx
+2026-05-14 00:35:35.793 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : Generated: ./output/залупа/Иванов_Иван_Иванович_2026-05-14.docx
+2026-05-14 00:35:35.799 INFO  [ForkJoinPool.commonPool-worker-1] r.c.service.BatchGenerationService       : Batch completed: success=1, errors=0
+2026-05-14 00:37:29.872 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-14 00:37:29.877 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-14 00:37:34.502 INFO  [JavaFX-Launcher] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-14 00:37:34.636 INFO  [JavaFX-Launcher] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@35e59f1b
+2026-05-14 00:37:34.637 INFO  [JavaFX-Launcher] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-14 00:37:34.683 INFO  [JavaFX-Launcher] o.f.c.internal.license.VersionPrinter    : Flyway Community Edition 9.22.3 by Redgate
+2026-05-14 00:37:34.683 INFO  [JavaFX-Launcher] o.f.c.internal.license.VersionPrinter    : See release notes here: https://rd.gt/416ObMi
+2026-05-14 00:37:34.683 INFO  [JavaFX-Launcher] o.f.c.internal.license.VersionPrinter    : 
+2026-05-14 00:37:34.692 INFO  [JavaFX-Launcher] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/certgen_db (PostgreSQL 16.8)
+2026-05-14 00:37:34.699 WARN  [JavaFX-Launcher] o.f.c.internal.database.base.Database    : Flyway upgrade recommended: PostgreSQL 16.8 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2026-05-14 00:37:34.722 INFO  [JavaFX-Launcher] o.f.core.internal.command.DbValidate     : Successfully validated 2 migrations (execution time 00:00.014s)
+2026-05-14 00:37:34.757 INFO  [JavaFX-Launcher] o.f.core.internal.command.DbMigrate      : Current version of schema "certgen": 1
+2026-05-14 00:37:34.759 INFO  [JavaFX-Launcher] o.f.core.internal.command.DbMigrate      : Schema "certgen" is up to date. No migration necessary.
+2026-05-14 00:37:47.192 INFO  [ForkJoinPool.commonPool-worker-1] r.c.service.BatchGenerationService       : Starting batch generation: batchId=2b723950-2ae8-4add-8bc0-d793f3a6f6fb, total=1, template=participation-template.pdf
+2026-05-14 00:37:47.289 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : === BUILD DATA ===
+2026-05-14 00:37:47.290 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : FULL NAME = Иванов Иван Иванович
+2026-05-14 00:37:47.290 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : EVENT = залупа
+2026-05-14 00:37:47.290 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : UNIVERSITY = МГУ
+2026-05-14 00:37:47.290 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : CITY = Москва
+2026-05-14 00:37:47.290 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : FACULTY = ФИТ
+2026-05-14 00:37:47.290 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : DATE = 14.05.2026
+2026-05-14 00:37:47.290 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : PLACEHOLDER MAP = {{{ФИО}}=Иванов Иван Иванович, {{МЕРОПРИЯТИЕ}}=залупа, {{УНИВЕРСИТЕТ}}=МГУ, {{ГОРОД}}=Москва, {{ФАКУЛЬТЕТ}}=ФИТ, {{ДАТА}}=14.05.2026}
+2026-05-14 00:37:47.430 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : Generated: ./output/залупа/Иванов_Иван_Иванович_2026-05-14.pdf
+2026-05-14 00:37:47.443 INFO  [ForkJoinPool.commonPool-worker-1] r.c.service.BatchGenerationService       : Batch completed: success=1, errors=0
+2026-05-14 00:37:53.384 INFO  [ForkJoinPool.commonPool-worker-1] r.c.service.BatchGenerationService       : Starting batch generation: batchId=58bb59c2-fdc3-487b-932c-82797a8437a5, total=1, template=participation-template.pdf
+2026-05-14 00:37:53.404 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : === BUILD DATA ===
+2026-05-14 00:37:53.404 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : FULL NAME = Иванов Иван Иванович
+2026-05-14 00:37:53.405 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : EVENT = залупа
+2026-05-14 00:37:53.405 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : UNIVERSITY = МГУ
+2026-05-14 00:37:53.405 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : CITY = Москва
+2026-05-14 00:37:53.405 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : FACULTY = ФИТ
+2026-05-14 00:37:53.405 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : DATE = 14.05.2026
+2026-05-14 00:37:53.405 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : PLACEHOLDER MAP = {{{ФИО}}=Иванов Иван Иванович, {{МЕРОПРИЯТИЕ}}=залупа, {{УНИВЕРСИТЕТ}}=МГУ, {{ГОРОД}}=Москва, {{ФАКУЛЬТЕТ}}=ФИТ, {{ДАТА}}=14.05.2026}
+2026-05-14 00:37:53.416 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : Generated: ./output/залупа/Иванов_Иван_Иванович_2026-05-14.pdf
+2026-05-14 00:37:53.423 INFO  [ForkJoinPool.commonPool-worker-1] r.c.service.BatchGenerationService       : Batch completed: success=1, errors=0
+2026-05-14 00:38:54.726 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-14 00:38:54.731 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-14 00:39:01.355 INFO  [JavaFX-Launcher] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-14 00:39:01.494 INFO  [JavaFX-Launcher] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@668bafbc
+2026-05-14 00:39:01.495 INFO  [JavaFX-Launcher] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-14 00:39:01.540 INFO  [JavaFX-Launcher] o.f.c.internal.license.VersionPrinter    : Flyway Community Edition 9.22.3 by Redgate
+2026-05-14 00:39:01.541 INFO  [JavaFX-Launcher] o.f.c.internal.license.VersionPrinter    : See release notes here: https://rd.gt/416ObMi
+2026-05-14 00:39:01.541 INFO  [JavaFX-Launcher] o.f.c.internal.license.VersionPrinter    : 
+2026-05-14 00:39:01.548 INFO  [JavaFX-Launcher] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/certgen_db (PostgreSQL 16.8)
+2026-05-14 00:39:01.554 WARN  [JavaFX-Launcher] o.f.c.internal.database.base.Database    : Flyway upgrade recommended: PostgreSQL 16.8 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2026-05-14 00:39:01.578 INFO  [JavaFX-Launcher] o.f.core.internal.command.DbValidate     : Successfully validated 2 migrations (execution time 00:00.015s)
+2026-05-14 00:39:01.613 INFO  [JavaFX-Launcher] o.f.core.internal.command.DbMigrate      : Current version of schema "certgen": 1
+2026-05-14 00:39:01.615 INFO  [JavaFX-Launcher] o.f.core.internal.command.DbMigrate      : Schema "certgen" is up to date. No migration necessary.
+2026-05-14 00:40:16.891 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-14 00:40:16.895 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-14 00:40:23.124 INFO  [JavaFX-Launcher] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-14 00:40:23.261 INFO  [JavaFX-Launcher] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@263eac84
+2026-05-14 00:40:23.261 INFO  [JavaFX-Launcher] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-14 00:40:23.306 INFO  [JavaFX-Launcher] o.f.c.internal.license.VersionPrinter    : Flyway Community Edition 9.22.3 by Redgate
+2026-05-14 00:40:23.306 INFO  [JavaFX-Launcher] o.f.c.internal.license.VersionPrinter    : See release notes here: https://rd.gt/416ObMi
+2026-05-14 00:40:23.306 INFO  [JavaFX-Launcher] o.f.c.internal.license.VersionPrinter    : 
+2026-05-14 00:40:23.315 INFO  [JavaFX-Launcher] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/certgen_db (PostgreSQL 16.8)
+2026-05-14 00:40:23.322 WARN  [JavaFX-Launcher] o.f.c.internal.database.base.Database    : Flyway upgrade recommended: PostgreSQL 16.8 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2026-05-14 00:40:23.343 INFO  [JavaFX-Launcher] o.f.core.internal.command.DbValidate     : Successfully validated 2 migrations (execution time 00:00.013s)
+2026-05-14 00:40:23.380 INFO  [JavaFX-Launcher] o.f.core.internal.command.DbMigrate      : Current version of schema "certgen": 1
+2026-05-14 00:40:23.382 INFO  [JavaFX-Launcher] o.f.core.internal.command.DbMigrate      : Schema "certgen" is up to date. No migration necessary.
+2026-05-14 00:41:31.474 INFO  [ForkJoinPool.commonPool-worker-1] r.c.service.BatchGenerationService       : Starting batch generation: batchId=34322c8e-513a-491c-84c2-07b4c49fa72a, total=1, template=participation-template.pdf
+2026-05-14 00:41:31.596 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : === BUILD DATA ===
+2026-05-14 00:41:31.596 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : FULL NAME = аымфмыфм
+2026-05-14 00:41:31.596 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : EVENT = залупа
+2026-05-14 00:41:31.596 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : UNIVERSITY = МГУ
+2026-05-14 00:41:31.596 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : CITY = Москва
+2026-05-14 00:41:31.596 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : FACULTY = ФИТ
+2026-05-14 00:41:31.596 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : DATE = 14.05.2026
+2026-05-14 00:41:31.597 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : PLACEHOLDER MAP = {{{ФИО}}=аымфмыфм, {{МЕРОПРИЯТИЕ}}=залупа, {{УНИВЕРСИТЕТ}}=МГУ, {{ГОРОД}}=Москва, {{ФАКУЛЬТЕТ}}=ФИТ, {{ДАТА}}=14.05.2026}
+2026-05-14 00:41:31.741 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : Generated: ./output/залупа/аымфмыфм_2026-05-14.pdf
+2026-05-14 00:41:31.752 INFO  [ForkJoinPool.commonPool-worker-1] r.c.service.BatchGenerationService       : Batch completed: success=1, errors=0
+2026-05-14 00:42:44.536 INFO  [ForkJoinPool.commonPool-worker-2] r.c.service.BatchGenerationService       : Starting batch generation: batchId=d90f9f88-ce9b-4394-98e3-266e5901d255, total=3, template=shablon-klev-club-c3um-p-shabloni-gramota-rossiya-3.jpg
+2026-05-14 00:42:44.559 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : === BUILD DATA ===
+2026-05-14 00:42:44.559 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : FULL NAME = аымфмыфм
+2026-05-14 00:42:44.559 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : EVENT = залупа
+2026-05-14 00:42:44.559 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : UNIVERSITY = МГУ
+2026-05-14 00:42:44.560 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : CITY = Москва
+2026-05-14 00:42:44.560 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : FACULTY = ФИТ
+2026-05-14 00:42:44.560 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : DATE = 14.05.2026
+2026-05-14 00:42:44.560 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : PLACEHOLDER MAP = {{{ФИО}}=аымфмыфм, {{МЕРОПРИЯТИЕ}}=залупа, {{УНИВЕРСИТЕТ}}=МГУ, {{ГОРОД}}=Москва, {{ФАКУЛЬТЕТ}}=ФИТ, {{ДАТА}}=14.05.2026}
+2026-05-14 00:42:44.565 INFO  [pool-4-thread-3] r.c.service.BatchGenerationService       : === BUILD DATA ===
+2026-05-14 00:42:44.565 INFO  [pool-4-thread-2] r.c.service.BatchGenerationService       : === BUILD DATA ===
+2026-05-14 00:42:44.565 INFO  [pool-4-thread-3] r.c.service.BatchGenerationService       : FULL NAME = АХМЭД Евгеньвич
+2026-05-14 00:42:44.566 INFO  [pool-4-thread-2] r.c.service.BatchGenerationService       : FULL NAME = БРДЫЩ
+2026-05-14 00:42:44.566 INFO  [pool-4-thread-2] r.c.service.BatchGenerationService       : EVENT = залупа
+2026-05-14 00:42:44.566 INFO  [pool-4-thread-3] r.c.service.BatchGenerationService       : EVENT = залупа
+2026-05-14 00:42:44.566 INFO  [pool-4-thread-2] r.c.service.BatchGenerationService       : UNIVERSITY = МГУ
+2026-05-14 00:42:44.566 INFO  [pool-4-thread-2] r.c.service.BatchGenerationService       : CITY = Донецк
+2026-05-14 00:42:44.566 INFO  [pool-4-thread-3] r.c.service.BatchGenerationService       : UNIVERSITY = СГТУПРУВФ
+2026-05-14 00:42:44.566 INFO  [pool-4-thread-2] r.c.service.BatchGenerationService       : FACULTY = ЗАЛУПАиОЧКО
+2026-05-14 00:42:44.566 INFO  [pool-4-thread-3] r.c.service.BatchGenerationService       : CITY = Саратов
+2026-05-14 00:42:44.566 INFO  [pool-4-thread-2] r.c.service.BatchGenerationService       : DATE = 14.05.2026
+2026-05-14 00:42:44.566 INFO  [pool-4-thread-3] r.c.service.BatchGenerationService       : FACULTY = ФИТ
+2026-05-14 00:42:44.566 INFO  [pool-4-thread-3] r.c.service.BatchGenerationService       : DATE = 14.05.2026
+2026-05-14 00:42:44.566 INFO  [pool-4-thread-2] r.c.service.BatchGenerationService       : PLACEHOLDER MAP = {{{ФИО}}=БРДЫЩ, {{МЕРОПРИЯТИЕ}}=залупа, {{УНИВЕРСИТЕТ}}=МГУ, {{ГОРОД}}=Донецк, {{ФАКУЛЬТЕТ}}=ЗАЛУПАиОЧКО, {{ДАТА}}=14.05.2026}
+2026-05-14 00:42:44.566 INFO  [pool-4-thread-3] r.c.service.BatchGenerationService       : PLACEHOLDER MAP = {{{ФИО}}=АХМЭД Евгеньвич, {{МЕРОПРИЯТИЕ}}=залупа, {{УНИВЕРСИТЕТ}}=СГТУПРУВФ, {{ГОРОД}}=Саратов, {{ФАКУЛЬТЕТ}}=ФИТ, {{ДАТА}}=14.05.2026}
+2026-05-14 00:42:45.325 INFO  [pool-4-thread-3] r.c.service.BatchGenerationService       : Generated: ./output/залупа/АХМЭД_Евгеньвич_2026-05-14.jpg
+2026-05-14 00:42:45.325 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : Generated: ./output/залупа/аымфмыфм_2026-05-14.jpg
+2026-05-14 00:42:45.325 INFO  [pool-4-thread-2] r.c.service.BatchGenerationService       : Generated: ./output/залупа/БРДЫЩ_2026-05-14.jpg
+2026-05-14 00:42:45.335 INFO  [ForkJoinPool.commonPool-worker-2] r.c.service.BatchGenerationService       : Batch completed: success=3, errors=0
+2026-05-14 00:43:09.388 INFO  [ForkJoinPool.commonPool-worker-2] r.c.service.BatchGenerationService       : Starting batch generation: batchId=ff06ad00-a858-42d6-adeb-cefc7a02f704, total=3, template=diploma-template.docx
+2026-05-14 00:43:09.424 INFO  [pool-5-thread-2] r.c.service.BatchGenerationService       : === BUILD DATA ===
+2026-05-14 00:43:09.424 INFO  [pool-5-thread-2] r.c.service.BatchGenerationService       : FULL NAME = БРДЫЩ
+2026-05-14 00:43:09.424 INFO  [pool-5-thread-2] r.c.service.BatchGenerationService       : EVENT = залупа
+2026-05-14 00:43:09.424 INFO  [pool-5-thread-2] r.c.service.BatchGenerationService       : UNIVERSITY = МГУ
+2026-05-14 00:43:09.425 INFO  [pool-5-thread-2] r.c.service.BatchGenerationService       : CITY = Донецк
+2026-05-14 00:43:09.425 INFO  [pool-5-thread-2] r.c.service.BatchGenerationService       : FACULTY = ЗАЛУПАиОЧКО
+2026-05-14 00:43:09.425 INFO  [pool-5-thread-2] r.c.service.BatchGenerationService       : DATE = 14.05.2026
+2026-05-14 00:43:09.425 INFO  [pool-5-thread-2] r.c.service.BatchGenerationService       : PLACEHOLDER MAP = {{{ФИО}}=БРДЫЩ, {{МЕРОПРИЯТИЕ}}=залупа, {{УНИВЕРСИТЕТ}}=МГУ, {{ГОРОД}}=Донецк, {{ФАКУЛЬТЕТ}}=ЗАЛУПАиОЧКО, {{ДАТА}}=14.05.2026}
+2026-05-14 00:43:09.427 INFO  [pool-5-thread-3] r.c.service.BatchGenerationService       : === BUILD DATA ===
+2026-05-14 00:43:09.427 INFO  [pool-5-thread-1] r.c.service.BatchGenerationService       : === BUILD DATA ===
+2026-05-14 00:43:09.427 INFO  [pool-5-thread-3] r.c.service.BatchGenerationService       : FULL NAME = АХМЭД Евгеньвич
+2026-05-14 00:43:09.427 INFO  [pool-5-thread-1] r.c.service.BatchGenerationService       : FULL NAME = аымфмыфм
+2026-05-14 00:43:09.427 INFO  [pool-5-thread-3] r.c.service.BatchGenerationService       : EVENT = залупа
+2026-05-14 00:43:09.427 INFO  [pool-5-thread-3] r.c.service.BatchGenerationService       : UNIVERSITY = СГТУПРУВФ
+2026-05-14 00:43:09.427 INFO  [pool-5-thread-1] r.c.service.BatchGenerationService       : EVENT = залупа
+2026-05-14 00:43:09.427 INFO  [pool-5-thread-3] r.c.service.BatchGenerationService       : CITY = Саратов
+2026-05-14 00:43:09.428 INFO  [pool-5-thread-3] r.c.service.BatchGenerationService       : FACULTY = ФИТ
+2026-05-14 00:43:09.428 INFO  [pool-5-thread-1] r.c.service.BatchGenerationService       : UNIVERSITY = МГУ
+2026-05-14 00:43:09.428 INFO  [pool-5-thread-1] r.c.service.BatchGenerationService       : CITY = Москва
+2026-05-14 00:43:09.428 INFO  [pool-5-thread-3] r.c.service.BatchGenerationService       : DATE = 14.05.2026
+2026-05-14 00:43:09.428 INFO  [pool-5-thread-1] r.c.service.BatchGenerationService       : FACULTY = ФИТ
+2026-05-14 00:43:09.428 INFO  [pool-5-thread-1] r.c.service.BatchGenerationService       : DATE = 14.05.2026
+2026-05-14 00:43:09.428 INFO  [pool-5-thread-3] r.c.service.BatchGenerationService       : PLACEHOLDER MAP = {{{ФИО}}=АХМЭД Евгеньвич, {{МЕРОПРИЯТИЕ}}=залупа, {{УНИВЕРСИТЕТ}}=СГТУПРУВФ, {{ГОРОД}}=Саратов, {{ФАКУЛЬТЕТ}}=ФИТ, {{ДАТА}}=14.05.2026}
+2026-05-14 00:43:09.428 INFO  [pool-5-thread-1] r.c.service.BatchGenerationService       : PLACEHOLDER MAP = {{{ФИО}}=аымфмыфм, {{МЕРОПРИЯТИЕ}}=залупа, {{УНИВЕРСИТЕТ}}=МГУ, {{ГОРОД}}=Москва, {{ФАКУЛЬТЕТ}}=ФИТ, {{ДАТА}}=14.05.2026}
+2026-05-14 00:43:09.821 INFO  [pool-5-thread-3] r.c.s.UniversalCertificateRenderer       : DOCX placeholders replaced
+2026-05-14 00:43:09.822 INFO  [pool-5-thread-1] r.c.s.UniversalCertificateRenderer       : DOCX placeholders replaced
+2026-05-14 00:43:09.823 INFO  [pool-5-thread-2] r.c.s.UniversalCertificateRenderer       : DOCX placeholders replaced
+2026-05-14 00:43:09.927 INFO  [pool-5-thread-3] r.c.s.UniversalCertificateRenderer       : DOCX rendered: ./output/залупа/АХМЭД_Евгеньвич_2026-05-14.docx
+2026-05-14 00:43:09.927 INFO  [pool-5-thread-1] r.c.s.UniversalCertificateRenderer       : DOCX rendered: ./output/залупа/аымфмыфм_2026-05-14.docx
+2026-05-14 00:43:09.927 INFO  [pool-5-thread-2] r.c.s.UniversalCertificateRenderer       : DOCX rendered: ./output/залупа/БРДЫЩ_2026-05-14.docx
+2026-05-14 00:43:09.928 INFO  [pool-5-thread-2] r.c.service.BatchGenerationService       : Generated: ./output/залупа/БРДЫЩ_2026-05-14.docx
+2026-05-14 00:43:09.928 INFO  [pool-5-thread-1] r.c.service.BatchGenerationService       : Generated: ./output/залупа/аымфмыфм_2026-05-14.docx
+2026-05-14 00:43:09.928 INFO  [pool-5-thread-3] r.c.service.BatchGenerationService       : Generated: ./output/залупа/АХМЭД_Евгеньвич_2026-05-14.docx
+2026-05-14 00:43:09.934 INFO  [ForkJoinPool.commonPool-worker-2] r.c.service.BatchGenerationService       : Batch completed: success=3, errors=0
+2026-05-14 00:44:38.144 INFO  [ForkJoinPool.commonPool-worker-3] r.c.service.BatchGenerationService       : Starting batch generation: batchId=224ec5bb-d73b-48af-a3d6-60accefb6493, total=3, template=shablon-klev-club-c3um-p-shabloni-gramota-rossiya-3-2.pdf
+2026-05-14 00:44:38.184 INFO  [pool-6-thread-2] r.c.service.BatchGenerationService       : === BUILD DATA ===
+2026-05-14 00:44:38.184 INFO  [pool-6-thread-2] r.c.service.BatchGenerationService       : FULL NAME = БРДЫЩ
+2026-05-14 00:44:38.184 INFO  [pool-6-thread-2] r.c.service.BatchGenerationService       : EVENT = залупа
+2026-05-14 00:44:38.184 INFO  [pool-6-thread-2] r.c.service.BatchGenerationService       : UNIVERSITY = МГУ
+2026-05-14 00:44:38.184 INFO  [pool-6-thread-2] r.c.service.BatchGenerationService       : CITY = Донецк
+2026-05-14 00:44:38.184 INFO  [pool-6-thread-2] r.c.service.BatchGenerationService       : FACULTY = ЗАЛУПАиОЧКО
+2026-05-14 00:44:38.185 INFO  [pool-6-thread-2] r.c.service.BatchGenerationService       : DATE = 14.05.2026
+2026-05-14 00:44:38.185 INFO  [pool-6-thread-2] r.c.service.BatchGenerationService       : PLACEHOLDER MAP = {{{ФИО}}=БРДЫЩ, {{МЕРОПРИЯТИЕ}}=залупа, {{УНИВЕРСИТЕТ}}=МГУ, {{ГОРОД}}=Донецк, {{ФАКУЛЬТЕТ}}=ЗАЛУПАиОЧКО, {{ДАТА}}=14.05.2026}
+2026-05-14 00:44:38.188 INFO  [pool-6-thread-1] r.c.service.BatchGenerationService       : === BUILD DATA ===
+2026-05-14 00:44:38.188 INFO  [pool-6-thread-3] r.c.service.BatchGenerationService       : === BUILD DATA ===
+2026-05-14 00:44:38.189 INFO  [pool-6-thread-1] r.c.service.BatchGenerationService       : FULL NAME = аымфмыфм
+2026-05-14 00:44:38.189 INFO  [pool-6-thread-3] r.c.service.BatchGenerationService       : FULL NAME = АХМЭД Евгеньвич
+2026-05-14 00:44:38.189 INFO  [pool-6-thread-1] r.c.service.BatchGenerationService       : EVENT = залупа
+2026-05-14 00:44:38.189 INFO  [pool-6-thread-3] r.c.service.BatchGenerationService       : EVENT = залупа
+2026-05-14 00:44:38.189 INFO  [pool-6-thread-1] r.c.service.BatchGenerationService       : UNIVERSITY = МГУ
+2026-05-14 00:44:38.189 INFO  [pool-6-thread-3] r.c.service.BatchGenerationService       : UNIVERSITY = СГТУПРУВФ
+2026-05-14 00:44:38.189 INFO  [pool-6-thread-1] r.c.service.BatchGenerationService       : CITY = Москва
+2026-05-14 00:44:38.189 INFO  [pool-6-thread-3] r.c.service.BatchGenerationService       : CITY = Саратов
+2026-05-14 00:44:38.189 INFO  [pool-6-thread-1] r.c.service.BatchGenerationService       : FACULTY = ФИТ
+2026-05-14 00:44:38.189 INFO  [pool-6-thread-3] r.c.service.BatchGenerationService       : FACULTY = ФИТ
+2026-05-14 00:44:38.189 INFO  [pool-6-thread-1] r.c.service.BatchGenerationService       : DATE = 14.05.2026
+2026-05-14 00:44:38.189 INFO  [pool-6-thread-3] r.c.service.BatchGenerationService       : DATE = 14.05.2026
+2026-05-14 00:44:38.189 INFO  [pool-6-thread-1] r.c.service.BatchGenerationService       : PLACEHOLDER MAP = {{{ФИО}}=аымфмыфм, {{МЕРОПРИЯТИЕ}}=залупа, {{УНИВЕРСИТЕТ}}=МГУ, {{ГОРОД}}=Москва, {{ФАКУЛЬТЕТ}}=ФИТ, {{ДАТА}}=14.05.2026}
+2026-05-14 00:44:38.189 INFO  [pool-6-thread-3] r.c.service.BatchGenerationService       : PLACEHOLDER MAP = {{{ФИО}}=АХМЭД Евгеньвич, {{МЕРОПРИЯТИЕ}}=залупа, {{УНИВЕРСИТЕТ}}=СГТУПРУВФ, {{ГОРОД}}=Саратов, {{ФАКУЛЬТЕТ}}=ФИТ, {{ДАТА}}=14.05.2026}
+2026-05-14 00:44:38.209 INFO  [pool-6-thread-3] r.c.service.BatchGenerationService       : Generated: ./output/залупа/АХМЭД_Евгеньвич_2026-05-14.pdf
+2026-05-14 00:44:38.209 INFO  [pool-6-thread-1] r.c.service.BatchGenerationService       : Generated: ./output/залупа/аымфмыфм_2026-05-14.pdf
+2026-05-14 00:44:38.209 INFO  [pool-6-thread-2] r.c.service.BatchGenerationService       : Generated: ./output/залупа/БРДЫЩ_2026-05-14.pdf
+2026-05-14 00:44:38.215 INFO  [ForkJoinPool.commonPool-worker-3] r.c.service.BatchGenerationService       : Batch completed: success=3, errors=0
+2026-05-14 00:47:06.390 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-14 00:47:06.398 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-14 00:47:11.863 INFO  [JavaFX-Launcher] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-14 00:47:12.012 INFO  [JavaFX-Launcher] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@25320f4
+2026-05-14 00:47:12.013 INFO  [JavaFX-Launcher] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-14 00:47:12.061 INFO  [JavaFX-Launcher] o.f.c.internal.license.VersionPrinter    : Flyway Community Edition 9.22.3 by Redgate
+2026-05-14 00:47:12.062 INFO  [JavaFX-Launcher] o.f.c.internal.license.VersionPrinter    : See release notes here: https://rd.gt/416ObMi
+2026-05-14 00:47:12.062 INFO  [JavaFX-Launcher] o.f.c.internal.license.VersionPrinter    : 
+2026-05-14 00:47:12.077 INFO  [JavaFX-Launcher] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/certgen_db (PostgreSQL 16.8)
+2026-05-14 00:47:12.083 WARN  [JavaFX-Launcher] o.f.c.internal.database.base.Database    : Flyway upgrade recommended: PostgreSQL 16.8 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2026-05-14 00:47:12.108 INFO  [JavaFX-Launcher] o.f.core.internal.command.DbValidate     : Successfully validated 2 migrations (execution time 00:00.015s)
+2026-05-14 00:47:12.144 INFO  [JavaFX-Launcher] o.f.core.internal.command.DbMigrate      : Current version of schema "certgen": 1
+2026-05-14 00:47:12.146 INFO  [JavaFX-Launcher] o.f.core.internal.command.DbMigrate      : Schema "certgen" is up to date. No migration necessary.
+2026-05-14 00:48:44.352 INFO  [ForkJoinPool.commonPool-worker-1] r.c.service.BatchGenerationService       : Starting batch generation: batchId=6c73b283-cc64-4827-bbc6-9d0c466927b6, total=1, template=shablon-klev-club-c3um-p-shabloni-gramota-rossiya-3.jpg
+2026-05-14 00:48:44.439 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : === BUILD DATA ===
+2026-05-14 00:48:44.440 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : FULL NAME = Иванов Иван Иванович
+2026-05-14 00:48:44.440 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : EVENT = залупа
+2026-05-14 00:48:44.440 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : UNIVERSITY = МГУ
+2026-05-14 00:48:44.440 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : CITY = Москва
+2026-05-14 00:48:44.440 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : FACULTY = ФИТ
+2026-05-14 00:48:44.440 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : DATE = 14.05.2026
+2026-05-14 00:48:44.440 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : PLACEHOLDER MAP = {{{ФИО}}=Иванов Иван Иванович, {{МЕРОПРИЯТИЕ}}=залупа, {{УНИВЕРСИТЕТ}}=МГУ, {{ГОРОД}}=Москва, {{ФАКУЛЬТЕТ}}=ФИТ, {{ДАТА}}=14.05.2026}
+2026-05-14 00:48:44.927 INFO  [pool-3-thread-1] r.c.s.UniversalCertificateRenderer       : Image rendered: ./output/залупа/Иванов_Иван_Иванович_2026-05-14.jpg
+2026-05-14 00:48:44.927 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : Generated: ./output/залупа/Иванов_Иван_Иванович_2026-05-14.jpg
+2026-05-14 00:48:44.939 INFO  [ForkJoinPool.commonPool-worker-1] r.c.service.BatchGenerationService       : Batch completed: success=1, errors=0
+2026-05-14 00:49:40.338 INFO  [ForkJoinPool.commonPool-worker-1] r.c.service.BatchGenerationService       : Starting batch generation: batchId=6f318586-6e77-48e9-ba59-3d7cb9b10dc4, total=1, template=shablon-klev-club-c3um-p-shabloni-gramota-rossiya-3.jpg
+2026-05-14 00:49:40.375 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : === BUILD DATA ===
+2026-05-14 00:49:40.375 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : FULL NAME = Иванов Иван Иванович
+2026-05-14 00:49:40.375 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : EVENT = залупа
+2026-05-14 00:49:40.375 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : UNIVERSITY = МГУ
+2026-05-14 00:49:40.375 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : CITY = Москва
+2026-05-14 00:49:40.375 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : FACULTY = ФИТ
+2026-05-14 00:49:40.376 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : DATE = 14.05.2026
+2026-05-14 00:49:40.376 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : PLACEHOLDER MAP = {{{ФИО}}=Иванов Иван Иванович, {{МЕРОПРИЯТИЕ}}=залупа, {{УНИВЕРСИТЕТ}}=МГУ, {{ГОРОД}}=Москва, {{ФАКУЛЬТЕТ}}=ФИТ, {{ДАТА}}=14.05.2026}
+2026-05-14 00:49:40.421 INFO  [pool-4-thread-1] r.c.s.UniversalCertificateRenderer       : Image rendered: ./output/залупа/Иванов_Иван_Иванович_2026-05-14.jpg
+2026-05-14 00:49:40.421 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : Generated: ./output/залупа/Иванов_Иван_Иванович_2026-05-14.jpg
+2026-05-14 00:49:40.429 INFO  [ForkJoinPool.commonPool-worker-1] r.c.service.BatchGenerationService       : Batch completed: success=1, errors=0
+2026-05-14 00:51:05.064 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-14 00:51:05.071 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-14 00:51:11.378 INFO  [JavaFX-Launcher] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-14 00:51:11.522 INFO  [JavaFX-Launcher] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@31f0b27
+2026-05-14 00:51:11.522 INFO  [JavaFX-Launcher] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-14 00:51:11.567 INFO  [JavaFX-Launcher] o.f.c.internal.license.VersionPrinter    : Flyway Community Edition 9.22.3 by Redgate
+2026-05-14 00:51:11.567 INFO  [JavaFX-Launcher] o.f.c.internal.license.VersionPrinter    : See release notes here: https://rd.gt/416ObMi
+2026-05-14 00:51:11.567 INFO  [JavaFX-Launcher] o.f.c.internal.license.VersionPrinter    : 
+2026-05-14 00:51:11.575 INFO  [JavaFX-Launcher] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/certgen_db (PostgreSQL 16.8)
+2026-05-14 00:51:11.583 WARN  [JavaFX-Launcher] o.f.c.internal.database.base.Database    : Flyway upgrade recommended: PostgreSQL 16.8 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2026-05-14 00:51:11.604 INFO  [JavaFX-Launcher] o.f.core.internal.command.DbValidate     : Successfully validated 2 migrations (execution time 00:00.012s)
+2026-05-14 00:51:11.640 INFO  [JavaFX-Launcher] o.f.core.internal.command.DbMigrate      : Current version of schema "certgen": 1
+2026-05-14 00:51:11.642 INFO  [JavaFX-Launcher] o.f.core.internal.command.DbMigrate      : Schema "certgen" is up to date. No migration necessary.
+2026-05-14 00:51:29.431 INFO  [ForkJoinPool.commonPool-worker-1] r.c.service.BatchGenerationService       : Starting batch generation: batchId=6365c55b-926d-4608-8065-09665feccbf2, total=1, template=participation-template.pdf
+2026-05-14 00:51:29.530 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : === BUILD DATA ===
+2026-05-14 00:51:29.530 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : FULL NAME = Иванов Иван Иванович
+2026-05-14 00:51:29.530 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : EVENT = залупа
+2026-05-14 00:51:29.531 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : UNIVERSITY = МГУ
+2026-05-14 00:51:29.531 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : CITY = Москва
+2026-05-14 00:51:29.531 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : FACULTY = ФИТ
+2026-05-14 00:51:29.531 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : DATE = 14.05.2026
+2026-05-14 00:51:29.531 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : PLACEHOLDER MAP = {{{ФИО}}=Иванов Иван Иванович, {{МЕРОПРИЯТИЕ}}=залупа, {{УНИВЕРСИТЕТ}}=МГУ, {{ГОРОД}}=Москва, {{ФАКУЛЬТЕТ}}=ФИТ, {{ДАТА}}=14.05.2026}
+2026-05-14 00:51:29.670 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : Generated: ./output/залупа/Иванов_Иван_Иванович_2026-05-14.pdf
+2026-05-14 00:51:29.683 INFO  [ForkJoinPool.commonPool-worker-1] r.c.service.BatchGenerationService       : Batch completed: success=1, errors=0
+2026-05-14 00:51:34.088 INFO  [ForkJoinPool.commonPool-worker-1] r.c.service.BatchGenerationService       : Starting batch generation: batchId=7665dcab-db20-4476-a0d2-d8a42c7efb4b, total=1, template=shablon-klev-club-c3um-p-shabloni-gramota-rossiya-3.jpg
+2026-05-14 00:51:34.110 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : === BUILD DATA ===
+2026-05-14 00:51:34.110 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : FULL NAME = Иванов Иван Иванович
+2026-05-14 00:51:34.110 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : EVENT = залупа
+2026-05-14 00:51:34.110 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : UNIVERSITY = МГУ
+2026-05-14 00:51:34.110 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : CITY = Москва
+2026-05-14 00:51:34.110 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : FACULTY = ФИТ
+2026-05-14 00:51:34.110 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : DATE = 14.05.2026
+2026-05-14 00:51:34.110 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : PLACEHOLDER MAP = {{{ФИО}}=Иванов Иван Иванович, {{МЕРОПРИЯТИЕ}}=залупа, {{УНИВЕРСИТЕТ}}=МГУ, {{ГОРОД}}=Москва, {{ФАКУЛЬТЕТ}}=ФИТ, {{ДАТА}}=14.05.2026}
+2026-05-14 00:51:34.570 INFO  [pool-4-thread-1] r.c.s.UniversalCertificateRenderer       : Image rendered: ./output/залупа/Иванов_Иван_Иванович_2026-05-14.jpg
+2026-05-14 00:51:34.570 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : Generated: ./output/залупа/Иванов_Иван_Иванович_2026-05-14.jpg
+2026-05-14 00:51:34.582 INFO  [ForkJoinPool.commonPool-worker-1] r.c.service.BatchGenerationService       : Batch completed: success=1, errors=0
+2026-05-14 00:57:04.041 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-14 00:57:04.047 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-14 00:57:09.612 INFO  [JavaFX-Launcher] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-14 00:57:09.753 INFO  [JavaFX-Launcher] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@261fea00
+2026-05-14 00:57:09.754 INFO  [JavaFX-Launcher] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-14 00:57:09.799 INFO  [JavaFX-Launcher] o.f.c.internal.license.VersionPrinter    : Flyway Community Edition 9.22.3 by Redgate
+2026-05-14 00:57:09.799 INFO  [JavaFX-Launcher] o.f.c.internal.license.VersionPrinter    : See release notes here: https://rd.gt/416ObMi
+2026-05-14 00:57:09.799 INFO  [JavaFX-Launcher] o.f.c.internal.license.VersionPrinter    : 
+2026-05-14 00:57:09.807 INFO  [JavaFX-Launcher] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/certgen_db (PostgreSQL 16.8)
+2026-05-14 00:57:09.814 WARN  [JavaFX-Launcher] o.f.c.internal.database.base.Database    : Flyway upgrade recommended: PostgreSQL 16.8 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2026-05-14 00:57:09.841 INFO  [JavaFX-Launcher] o.f.core.internal.command.DbValidate     : Successfully validated 2 migrations (execution time 00:00.017s)
+2026-05-14 00:57:09.876 INFO  [JavaFX-Launcher] o.f.core.internal.command.DbMigrate      : Current version of schema "certgen": 1
+2026-05-14 00:57:09.878 INFO  [JavaFX-Launcher] o.f.core.internal.command.DbMigrate      : Schema "certgen" is up to date. No migration necessary.
+2026-05-14 00:57:34.442 INFO  [ForkJoinPool.commonPool-worker-1] r.c.service.BatchGenerationService       : Starting batch generation: batchId=1008eb2a-62e8-474d-bbdb-d4aa92873fe0, total=1, template=shablon-klev-club-c3um-p-shabloni-gramota-rossiya-3-2.pdf
+2026-05-14 00:57:34.556 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : === BUILD DATA ===
+2026-05-14 00:57:34.556 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : FULL NAME = Иванов Иван Иванович
+2026-05-14 00:57:34.556 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : EVENT = залупа
+2026-05-14 00:57:34.556 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : UNIVERSITY = МГУ
+2026-05-14 00:57:34.556 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : CITY = Москва
+2026-05-14 00:57:34.557 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : FACULTY = ФИТ
+2026-05-14 00:57:34.557 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : DATE = 14.05.2026
+2026-05-14 00:57:34.557 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : PLACEHOLDER MAP = {{{ФИО}}=Иванов Иван Иванович, {{МЕРОПРИЯТИЕ}}=залупа, {{УНИВЕРСИТЕТ}}=МГУ, {{ГОРОД}}=Москва, {{ФАКУЛЬТЕТ}}=ФИТ, {{ДАТА}}=14.05.2026}
+2026-05-14 00:57:34.693 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : Generated: ./output/залупа/Иванов_Иван_Иванович_2026-05-14.pdf
+2026-05-14 00:57:34.705 INFO  [ForkJoinPool.commonPool-worker-1] r.c.service.BatchGenerationService       : Batch completed: success=1, errors=0
+2026-05-14 00:57:45.995 INFO  [ForkJoinPool.commonPool-worker-1] r.c.service.BatchGenerationService       : Starting batch generation: batchId=11a07c6c-9008-4a2a-828a-51551936271a, total=1, template=shablon-klev-club-c3um-p-shabloni-gramota-rossiya-3-2.pdf
+2026-05-14 00:57:46.019 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : === BUILD DATA ===
+2026-05-14 00:57:46.019 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : FULL NAME = Иванов Иван Иванович
+2026-05-14 00:57:46.019 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : EVENT = залупа
+2026-05-14 00:57:46.020 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : UNIVERSITY = МГУ
+2026-05-14 00:57:46.020 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : CITY = Москва
+2026-05-14 00:57:46.020 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : FACULTY = ФИТ
+2026-05-14 00:57:46.020 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : DATE = 14.05.2026
+2026-05-14 00:57:46.020 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : PLACEHOLDER MAP = {{{ФИО}}=Иванов Иван Иванович, {{МЕРОПРИЯТИЕ}}=залупа, {{УНИВЕРСИТЕТ}}=МГУ, {{ГОРОД}}=Москва, {{ФАКУЛЬТЕТ}}=ФИТ, {{ДАТА}}=14.05.2026}
+2026-05-14 00:57:46.031 INFO  [pool-4-thread-1] r.c.service.BatchGenerationService       : Generated: ./output/залупа/Иванов_Иван_Иванович_2026-05-14.pdf
+2026-05-14 00:57:46.044 INFO  [ForkJoinPool.commonPool-worker-1] r.c.service.BatchGenerationService       : Batch completed: success=1, errors=0
+2026-05-14 00:57:57.626 INFO  [ForkJoinPool.commonPool-worker-1] r.c.service.BatchGenerationService       : Starting batch generation: batchId=561108f5-a128-4249-a3a9-ccf5499267f1, total=1, template=shablon-klev-club-c3um-p-shabloni-gramota-rossiya-3.jpg
+2026-05-14 00:57:57.643 INFO  [pool-5-thread-1] r.c.service.BatchGenerationService       : === BUILD DATA ===
+2026-05-14 00:57:57.644 INFO  [pool-5-thread-1] r.c.service.BatchGenerationService       : FULL NAME = Иванов Иван Иванович
+2026-05-14 00:57:57.644 INFO  [pool-5-thread-1] r.c.service.BatchGenerationService       : EVENT = залупа
+2026-05-14 00:57:57.644 INFO  [pool-5-thread-1] r.c.service.BatchGenerationService       : UNIVERSITY = МГУ
+2026-05-14 00:57:57.644 INFO  [pool-5-thread-1] r.c.service.BatchGenerationService       : CITY = Москва
+2026-05-14 00:57:57.644 INFO  [pool-5-thread-1] r.c.service.BatchGenerationService       : FACULTY = ФИТ
+2026-05-14 00:57:57.644 INFO  [pool-5-thread-1] r.c.service.BatchGenerationService       : DATE = 14.05.2026
+2026-05-14 00:57:57.644 INFO  [pool-5-thread-1] r.c.service.BatchGenerationService       : PLACEHOLDER MAP = {{{ФИО}}=Иванов Иван Иванович, {{МЕРОПРИЯТИЕ}}=залупа, {{УНИВЕРСИТЕТ}}=МГУ, {{ГОРОД}}=Москва, {{ФАКУЛЬТЕТ}}=ФИТ, {{ДАТА}}=14.05.2026}
+2026-05-14 00:57:58.185 INFO  [pool-5-thread-1] r.c.s.UniversalCertificateRenderer       : Image rendered: ./output/залупа/Иванов_Иван_Иванович_2026-05-14.jpg
+2026-05-14 00:57:58.185 INFO  [pool-5-thread-1] r.c.service.BatchGenerationService       : Generated: ./output/залупа/Иванов_Иван_Иванович_2026-05-14.jpg
+2026-05-14 00:57:58.193 INFO  [ForkJoinPool.commonPool-worker-1] r.c.service.BatchGenerationService       : Batch completed: success=1, errors=0
+2026-05-14 00:58:53.219 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-14 00:58:53.225 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-14 00:58:58.237 INFO  [JavaFX-Launcher] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-14 00:58:58.370 INFO  [JavaFX-Launcher] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@229a08b3
+2026-05-14 00:58:58.371 INFO  [JavaFX-Launcher] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-14 00:58:58.417 INFO  [JavaFX-Launcher] o.f.c.internal.license.VersionPrinter    : Flyway Community Edition 9.22.3 by Redgate
+2026-05-14 00:58:58.417 INFO  [JavaFX-Launcher] o.f.c.internal.license.VersionPrinter    : See release notes here: https://rd.gt/416ObMi
+2026-05-14 00:58:58.417 INFO  [JavaFX-Launcher] o.f.c.internal.license.VersionPrinter    : 
+2026-05-14 00:58:58.426 INFO  [JavaFX-Launcher] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/certgen_db (PostgreSQL 16.8)
+2026-05-14 00:58:58.435 WARN  [JavaFX-Launcher] o.f.c.internal.database.base.Database    : Flyway upgrade recommended: PostgreSQL 16.8 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 15.
+2026-05-14 00:58:58.454 INFO  [JavaFX-Launcher] o.f.core.internal.command.DbValidate     : Successfully validated 2 migrations (execution time 00:00.011s)
+2026-05-14 00:58:58.489 INFO  [JavaFX-Launcher] o.f.core.internal.command.DbMigrate      : Current version of schema "certgen": 1
+2026-05-14 00:58:58.491 INFO  [JavaFX-Launcher] o.f.core.internal.command.DbMigrate      : Schema "certgen" is up to date. No migration necessary.
+2026-05-14 00:59:17.649 INFO  [ForkJoinPool.commonPool-worker-1] r.c.service.BatchGenerationService       : Starting batch generation: batchId=8906b3e3-81be-433b-a9ff-bf133029f768, total=1, template=shablon-klev-club-c3um-p-shabloni-gramota-rossiya-3.jpg
+2026-05-14 00:59:17.751 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : === BUILD DATA ===
+2026-05-14 00:59:17.751 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : FULL NAME = Иванов Иван Иванович
+2026-05-14 00:59:17.752 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : EVENT = залупа
+2026-05-14 00:59:17.752 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : UNIVERSITY = МГУ
+2026-05-14 00:59:17.752 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : CITY = Москва
+2026-05-14 00:59:17.752 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : FACULTY = ФИТ
+2026-05-14 00:59:17.752 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : DATE = 14.05.2026
+2026-05-14 00:59:17.752 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : PLACEHOLDER MAP = {{{ФИО}}=Иванов Иван Иванович, {{МЕРОПРИЯТИЕ}}=залупа, {{УНИВЕРСИТЕТ}}=МГУ, {{ГОРОД}}=Москва, {{ФАКУЛЬТЕТ}}=ФИТ, {{ДАТА}}=14.05.2026}
+2026-05-14 00:59:18.193 INFO  [pool-3-thread-1] r.c.s.UniversalCertificateRenderer       : Image rendered: ./output/залупа/Иванов_Иван_Иванович_2026-05-14.jpg
+2026-05-14 00:59:18.193 INFO  [pool-3-thread-1] r.c.service.BatchGenerationService       : Generated: ./output/залупа/Иванов_Иван_Иванович_2026-05-14.jpg
+2026-05-14 00:59:18.206 INFO  [ForkJoinPool.commonPool-worker-1] r.c.service.BatchGenerationService       : Batch completed: success=1, errors=0
+2026-05-14 00:59:31.715 INFO  [  AppKit Thread] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-14 00:59:31.719 INFO  [  AppKit Thread] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

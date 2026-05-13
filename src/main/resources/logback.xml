@@ -1,0 +1,127 @@
+<!-- ============================================================
+     CertGen — Logback конфигурация
+     Ротация: ежедневно, хранение 90 дней, макс. 50 МБ на файл
+     Appender'ы: CONSOLE, FILE (rolling), DB (INFO+)
+     ============================================================ -->
+<configuration scan="true" scanPeriod="30 seconds">
+
+    <!-- ── Переменные ── -->
+    <property name="LOG_PATH"    value="${LOGS_PATH:-./logs}"/>
+    <property name="APP_NAME"    value="certgen"/>
+    <property name="MAX_SIZE"    value="50MB"/>
+    <property name="MAX_HISTORY" value="${LOG_RETENTION_DAYS:-90}"/>
+
+    <!-- Цветной паттерн для консоли -->
+    <property name="CONSOLE_PATTERN"
+              value="%d{HH:mm:ss.SSS} %highlight(%-5level) %cyan([%15.15t]) %yellow(%-40.40logger{39}) : %msg%n"/>
+
+    <!-- Паттерн для файла (без ANSI-кодов) -->
+    <property name="FILE_PATTERN"
+              value="%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level [%15t] %-40.40logger{39} : %msg%n"/>
+
+    <!-- ── CONSOLE appender ── -->
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>${CONSOLE_PATTERN}</pattern>
+            <charset>UTF-8</charset>
+        </encoder>
+    </appender>
+
+    <!-- ── FILE appender (rolling, daily + size) ── -->
+    <appender name="FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>${LOG_PATH}/${APP_NAME}.log</file>
+        <encoder>
+            <pattern>${FILE_PATTERN}</pattern>
+            <charset>UTF-8</charset>
+        </encoder>
+        <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+            <!-- Ротация: ежедневно и при превышении размера -->
+            <fileNamePattern>
+                ${LOG_PATH}/archive/${APP_NAME}-%d{yyyy-MM-dd}.%i.log.gz
+            </fileNamePattern>
+            <maxFileSize>${MAX_SIZE}</maxFileSize>
+            <maxHistory>${MAX_HISTORY}</maxHistory>
+            <totalSizeCap>2GB</totalSizeCap>
+        </rollingPolicy>
+        <!-- Буферизация для производительности -->
+        <immediateFlush>false</immediateFlush>
+    </appender>
+
+    <!-- ── ASYNC обёртка для FILE (не блокирует генерацию) ── -->
+    <appender name="ASYNC_FILE" class="ch.qos.logback.classic.AsyncAppender">
+        <appender-ref ref="FILE"/>
+        <queueSize>1024</queueSize>
+        <discardingThreshold>0</discardingThreshold>
+        <includeCallerData>false</includeCallerData>
+        <neverBlock>false</neverBlock>
+    </appender>
+
+    <!-- ── ERROR FILE (только ошибки, отдельный файл) ── -->
+    <appender name="ERROR_FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>${LOG_PATH}/${APP_NAME}-errors.log</file>
+        <filter class="ch.qos.logback.classic.filter.LevelFilter">
+            <level>ERROR</level>
+            <onMatch>ACCEPT</onMatch>
+            <onMismatch>DENY</onMismatch>
+        </filter>
+        <encoder>
+            <pattern>${FILE_PATTERN}</pattern>
+            <charset>UTF-8</charset>
+        </encoder>
+        <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+            <fileNamePattern>
+                ${LOG_PATH}/archive/${APP_NAME}-errors-%d{yyyy-MM-dd}.%i.log.gz
+            </fileNamePattern>
+            <maxFileSize>${MAX_SIZE}</maxFileSize>
+            <maxHistory>${MAX_HISTORY}</maxHistory>
+        </rollingPolicy>
+    </appender>
+
+    <!-- ── GENERATION FILE (журнал операций генерации) ── -->
+    <appender name="GENERATION_FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>${LOG_PATH}/${APP_NAME}-generation.log</file>
+        <encoder>
+            <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level : %msg%n</pattern>
+            <charset>UTF-8</charset>
+        </encoder>
+        <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+            <fileNamePattern>
+                ${LOG_PATH}/archive/${APP_NAME}-generation-%d{yyyy-MM-dd}.%i.log.gz
+            </fileNamePattern>
+            <maxFileSize>${MAX_SIZE}</maxFileSize>
+            <maxHistory>${MAX_HISTORY}</maxHistory>
+        </rollingPolicy>
+    </appender>
+
+    <!-- ── Уровни логирования ── -->
+
+    <!-- Генерация: пишем и в общий файл, и в отдельный журнал -->
+    <logger name="ru.certgen.service.CertificateGeneratorService" level="INFO" additivity="true">
+        <appender-ref ref="GENERATION_FILE"/>
+    </logger>
+    <logger name="ru.certgen.service.BatchGenerationService" level="INFO" additivity="true">
+        <appender-ref ref="GENERATION_FILE"/>
+    </logger>
+
+    <!-- Весь код приложения -->
+    <logger name="ru.certgen" level="${LOG_LEVEL_APP:-DEBUG}" additivity="false">
+        <appender-ref ref="CONSOLE"/>
+        <appender-ref ref="ASYNC_FILE"/>
+        <appender-ref ref="ERROR_FILE"/>
+    </logger>
+
+    <!-- Hibernate: только WARN в prod, SQL в dev (см. application.yml) -->
+    <logger name="org.hibernate"         level="${LOG_LEVEL_HIBERNATE:-WARN}"/>
+    <logger name="org.hibernate.SQL"     level="${LOG_LEVEL_HIBERNATE:-WARN}"/>
+    <logger name="com.zaxxer.hikari"     level="INFO"/>
+    <logger name="org.flywaydb"          level="INFO"/>
+    <logger name="org.springframework"   level="WARN"/>
+
+    <!-- ── Root logger ── -->
+    <root level="${LOG_LEVEL_ROOT:-INFO}">
+        <appender-ref ref="CONSOLE"/>
+        <appender-ref ref="ASYNC_FILE"/>
+        <appender-ref ref="ERROR_FILE"/>
+    </root>
+
+</configuration>

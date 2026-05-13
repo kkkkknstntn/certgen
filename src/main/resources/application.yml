@@ -1,0 +1,21 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/certgen_db
+    username: certgen
+    password: certgen_secret
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        format_sql: true
+        default_schema: certgen
+
+  flyway:
+    enabled: true
+    schemas: certgen
+
+logging:
+  level:
+    ru.certgen: DEBUG

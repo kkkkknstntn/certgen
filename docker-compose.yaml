@@ -1,0 +1,170 @@
+version: "3.9"
+
+# ============================================================
+# CertGen — Docker Compose
+# Сервисы: PostgreSQL, pgAdmin (опционально), certgen-app
+# Запуск:  docker compose up -d
+# Остановка: docker compose down
+# Полный сброс (с данными): docker compose down -v
+# ============================================================
+
+networks:
+  certgen-net:
+    driver: bridge
+
+volumes:
+  postgres-data:
+    driver: local
+  certgen-output:
+    driver: local
+  certgen-templates:
+    driver: local
+  certgen-logs:
+    driver: local
+
+services:
+
+  # ── PostgreSQL 16 ───────────────────────────────────────────
+  postgres:
+    image: postgres:16-alpine
+    container_name: certgen-postgres
+    restart: unless-stopped
+    networks:
+      - certgen-net
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    environment:
+      POSTGRES_DB:       ${POSTGRES_DB:-certgen_db}
+      POSTGRES_USER:     ${POSTGRES_USER:-certgen}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-certgen_secret}
+      PGDATA:            /var/lib/postgresql/data/pgdata
+      # Создать схему сразу при первом старте
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8 --locale=ru_RU.UTF-8"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      # Инициализационный скрипт (выполняется однократно при первом запуске)
+      - ./sql/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-certgen} -d ${POSTGRES_DB:-certgen_db}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+    command: >
+      postgres
+        -c max_connections=100
+        -c shared_buffers=256MB
+        -c effective_cache_size=1GB
+        -c work_mem=4MB
+        -c maintenance_work_mem=64MB
+        -c log_min_duration_statement=1000
+        -c log_line_prefix='%t [%p] %u@%d '
+        -c timezone=Europe/Moscow
+
+  # ── pgAdmin 4 (опционально, профиль tools) ─────────────────
+#  pgadmin:
+#    image: dpage/pgadmin4:latest
+#    container_name: certgen-pgadmin
+#    restart: unless-stopped
+#    profiles:
+#      - tools
+#    networks:
+#      - certgen-net
+#    ports:
+#      - "${PGADMIN_PORT:-5050}:80"
+#    environment:
+#      PGADMIN_DEFAULT_EMAIL:    ${PGADMIN_EMAIL:-admin@certgen.local}
+#      PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_PASSWORD:-admin}
+#      PGADMIN_CONFIG_SERVER_MODE: "False"
+#      PGADMIN_CONFIG_MASTER_PASSWORD_REQUIRED: "False"
+#    volumes:
+#      - ./docker/pgadmin/servers.json:/pgd/servers.json:ro
+#    depends_on:
+#      postgres:
+#        condition: service_healthy
+
+  # ── CertGen Application ─────────────────────────────────────
+#  certgen-app:
+#    build:
+#      context: .
+#      dockerfile: Dockerfile
+#      args:
+#        APP_VERSION: ${APP_VERSION:-1.0.0}
+#    image: certgen-app:${APP_VERSION:-1.0.0}
+#    container_name: certgen-app
+#    restart: unless-stopped
+#    networks:
+#      - certgen-net
+#    depends_on:
+#      postgres:
+#        condition: service_healthy
+#    environment:
+#      # БД
+#      DB_URL:      jdbc:postgresql://postgres:5432/${POSTGRES_DB:-certgen_db}
+#      DB_USERNAME: ${POSTGRES_USER:-certgen}
+#      DB_PASSWORD: ${POSTGRES_PASSWORD:-certgen_secret}
+#      DB_POOL_SIZE: ${DB_POOL_SIZE:-10}
+#
+#      # Пути (внутри контейнера)
+#      OUTPUT_ROOT_PATH:    /app/output
+#      TEMPLATES_ROOT_PATH: /app/templates
+#      LOGS_PATH:           /app/logs
+#
+#      # Генерация
+#      BATCH_THREAD_POOL_SIZE: ${BATCH_THREAD_POOL_SIZE:-4}
+#      PDF_DPI:                ${PDF_DPI:-150}
+#      LOG_RETENTION_DAYS:     ${LOG_RETENTION_DAYS:-90}
+#
+#      # Логирование
+#      LOG_LEVEL_ROOT:    ${LOG_LEVEL_ROOT:-INFO}
+#      LOG_LEVEL_APP:     ${LOG_LEVEL_APP:-DEBUG}
+#      LOG_LEVEL_HIBERNATE: ${LOG_LEVEL_HIBERNATE:-WARN}
+#
+#      # JVM
+#      JAVA_OPTS: >-
+#        -Xms256m
+#        -Xmx1g
+#        -XX:+UseG1GC
+#        -Dfile.encoding=UTF-8
+#        -Duser.timezone=Europe/Moscow
+#    volumes:
+#      - certgen-output:/app/output
+#      - certgen-templates:/app/templates
+#      - certgen-logs:/app/logs
+#      # Для передачи конфига без пересборки образа
+#      - ./src/main/resources/application.yaml:/app/config/application.yaml:ro
+#    # Десктопное приложение — JavaFX требует дисплей.
+#    # В Docker используется VNC или headless-режим (если нужен сервер).
+#    # Раскомментировать для X11-forwarding на Linux:
+#    # environment:
+#    #   DISPLAY: ${DISPLAY:-:0}
+#    # volumes:
+#    #   - /tmp/.X11-unix:/tmp/.X11-unix
+#    healthcheck:
+#      test: ["CMD-SHELL", "test -f /app/logs/certgen.log && echo OK"]
+#      interval: 30s
+#      timeout: 10s
+#      retries: 3
+#      start_period: 60s
+
+  # ── Flyway migrations (одноразовый контейнер) ──────────────
+  flyway:
+    image: flyway/flyway:10-alpine
+    container_name: certgen-flyway
+    networks:
+      - certgen-net
+    depends_on:
+      postgres:
+        condition: service_healthy
+    command: >
+      -url=jdbc:postgresql://postgres:5432/${POSTGRES_DB:-certgen_db}
+      -user=${POSTGRES_USER:-certgen}
+      -password=${POSTGRES_PASSWORD:-certgen_secret}
+      -schemas=certgen
+      -locations=filesystem:/flyway/sql
+      -baselineOnMigrate=true
+      migrate
+    volumes:
+      - ./sql:/flyway/sql:ro
+    # Запускается один раз, потом завершается (exit 0)
+    restart: "no"

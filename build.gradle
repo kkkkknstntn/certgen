@@ -1,0 +1,68 @@
+plugins {
+    id 'java'
+    id 'application'
+    id 'org.springframework.boot' version '3.2.6'
+    id 'io.spring.dependency-management' version '1.1.4'
+    id 'org.openjfx.javafxplugin' version '0.1.0'
+}
+
+group = 'ru'
+version = '0.0.1-SNAPSHOT'
+description = 'certgen'
+
+def javafxVersion = '21.0.2'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+
+    // Spring Boot core
+    implementation 'org.springframework.boot:spring-boot-starter'
+
+    // JPA
+    implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+
+    // Flyway
+    implementation 'org.flywaydb:flyway-core'
+
+    // PostgreSQL
+    runtimeOnly 'org.postgresql:postgresql'
+
+    // JavaFX
+    implementation "org.openjfx:javafx-controls:21.0.2"
+    implementation "org.openjfx:javafx-fxml:21.0.2"
+
+    implementation 'org.apache.poi:poi-ooxml:5.2.5'
+    implementation 'com.opencsv:opencsv:5.9'
+
+    // Lombok
+    compileOnly 'org.projectlombok:lombok'
+    annotationProcessor 'org.projectlombok:lombok'
+
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+
+
+    implementation 'com.itextpdf:kernel:8.0.3'
+    implementation 'com.itextpdf:layout:8.0.3'
+    implementation 'com.itextpdf:io:8.0.3'
+}
+
+javafx {
+    version = javafxVersion
+    modules = [ 'javafx.controls', 'javafx.fxml' ]
+}
+
+tasks.named('test') {
+    useJUnitPlatform()
+}
+application {
+    mainClass = 'ru.certgen.CertGenApplication'
+}
